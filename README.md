@@ -28,7 +28,7 @@ Programul este în română, engleză și italiană.
 
 ### Cum îl obțineți
 
-Scrieți la **bughys22@gmail.com** pentru program, o licență sau ajutor. O instalare nouă are 3 zile de probă gratuită.
+**Zyravex Security este un produs contra cost.** Aveți 3 zile de probă gratuită, apoi este nevoie de o licență. Manualul complet și ajutorul la instalare sunt incluse în preț. Pentru ofertă, scrieți la **bughys22@gmail.com** și spuneți câte calculatoare aveți.
 
 Pașii de instalare sunt în [ghidul scurt](INSTALL.md#română). Pentru manualul complet de folosire, scrieți în privat la aceeași adresă.
 
@@ -69,7 +69,7 @@ The program is available in Romanian, English and Italian.
 
 ### How to get it
 
-Write to **bughys22@gmail.com** for the program, a licence or help. A new installation includes a free 3-day trial.
+**Zyravex Security is a paid product.** You have a free 3-day trial, then a licence is required. The full manual and help with installation are included in the price. For a quote, write to **bughys22@gmail.com** and say how many computers you have.
 
 The installation steps are in the [short guide](INSTALL.md#english). For the full user manual, write privately to the same address.
 
@@ -110,7 +110,7 @@ Il programma è disponibile in rumeno, inglese e italiano.
 
 ### Come ottenerlo
 
-Scrivete a **bughys22@gmail.com** per il programma, una licenza o assistenza. Una nuova installazione include 3 giorni di prova gratuita.
+**Zyravex Security è un prodotto a pagamento.** Avete 3 giorni di prova gratuita, poi serve una licenza. Il manuale completo e l’assistenza per l’installazione sono inclusi nel prezzo. Per un’offerta, scrivete a **bughys22@gmail.com** e indicate quanti computer avete.
 
 I passaggi per installare sono nella [guida breve](INSTALL.md#italiano). Per il manuale completo, scrivete in privato allo stesso indirizzo.
 
