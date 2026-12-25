@@ -30,6 +30,8 @@ Programul este în română, engleză și italiană.
 
 Scrieți la **bughys22@gmail.com** pentru program, o licență sau ajutor. O instalare nouă are 3 zile de probă gratuită.
 
+Pașii de instalare sunt în [ghidul scurt](INSTALL.md#română). Pentru manualul complet de folosire, scrieți în privat la aceeași adresă.
+
 Installerul nu are încă un certificat comercial, așa că Windows poate afișa un avertisment sau îl poate bloca. Folosiți numai installerul primit direct de la noi și nu opriți protecțiile Windows pentru a-l instala.
 
 ### Bine de știut
@@ -69,6 +71,8 @@ The program is available in Romanian, English and Italian.
 
 Write to **bughys22@gmail.com** for the program, a licence or help. A new installation includes a free 3-day trial.
 
+The installation steps are in the [short guide](INSTALL.md#english). For the full user manual, write privately to the same address.
+
 The installer does not have a commercial certificate yet, so Windows may show a warning or block it. Only use an installer received directly from us, and do not turn off Windows protections to install it.
 
 ### Good to know
@@ -107,6 +111,8 @@ Il programma è disponibile in rumeno, inglese e italiano.
 ### Come ottenerlo
 
 Scrivete a **bughys22@gmail.com** per il programma, una licenza o assistenza. Una nuova installazione include 3 giorni di prova gratuita.
+
+I passaggi per installare sono nella [guida breve](INSTALL.md#italiano). Per il manuale completo, scrivete in privato allo stesso indirizzo.
 
 Il programma di installazione non ha ancora un certificato commerciale, quindi Windows può mostrare un avviso o bloccarlo. Usate solo quello ricevuto direttamente da noi e non disattivate le protezioni di Windows per installarlo.
 
