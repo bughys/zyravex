@@ -28,7 +28,9 @@ Programul este în română, engleză și italiană.
 
 ### Cum îl obțineți
 
-**Zyravex Security este un produs contra cost.** Aveți 3 zile de probă gratuită, apoi este nevoie de o licență. Manualul complet și ajutorul la instalare sunt incluse în preț. Pentru ofertă, scrieți la **bughys22@gmail.com** și spuneți câte calculatoare aveți.
+**Zyravex Security este în perioada de testare.** Căutăm câțiva testeri, care primesc gratuit o licență de 2 luni. După perioada de testare, programul va fi contra cost. Ca să participați, scrieți la **bughys22@gmail.com** și spuneți ce versiune de Windows aveți și câte calculatoare.
+
+Fiind o versiune de test, pot apărea erori sau blocări din greșeală. Faceți copii de siguranță și nu o instalați pe calculatoare de care depinde munca dumneavoastră.
 
 Pașii de instalare sunt în [ghidul scurt](INSTALL.md#română). Pentru manualul complet de folosire, scrieți în privat la aceeași adresă.
 
@@ -38,6 +40,10 @@ Installerul nu are încă un certificat comercial, așa că Windows poate afișa
 
 - Niciun program de securitate nu poate garanta că un calculator nu va fi atacat. Păstrați copii de siguranță.
 - Pentru verificarea licenței, programul trimite la fiecare 6 ore un identificator al calculatorului, numele lui, țara, versiunile Windows și Zyravex și codul de activare. Nu trimite pentru licență fișiere, alerte sau activitate.
+
+### Ați găsit un bug?
+
+Scrieți la **bughys22@gmail.com**: ce făceați, ce s-a întâmplat, versiunea de Windows și de Zyravex și dacă problema se repetă. O captură de ecran ajută mult. Nu trimiteți parole sau coduri de licență.
 
 ### Contact
 
@@ -69,7 +75,9 @@ The program is available in Romanian, English and Italian.
 
 ### How to get it
 
-**Zyravex Security is a paid product.** You have a free 3-day trial, then a licence is required. The full manual and help with installation are included in the price. For a quote, write to **bughys22@gmail.com** and say how many computers you have.
+**Zyravex Security is in its testing period.** We are looking for a few testers, who receive a free 2-month licence. After the testing period, the program will be paid. To take part, write to **bughys22@gmail.com** and say which version of Windows you have and how many computers.
+
+As this is a test version, errors or mistaken blocks may occur. Keep backups and do not install it on computers your work depends on.
 
 The installation steps are in the [short guide](INSTALL.md#english). For the full user manual, write privately to the same address.
 
@@ -79,6 +87,10 @@ The installer does not have a commercial certificate yet, so Windows may show a 
 
 - No security program can guarantee that a computer will never be attacked. Keep backups.
 - To check the licence, every 6 hours the program sends a computer identifier, the computer's name, its country, the Windows and Zyravex versions and the activation code. The licence check does not send files, alerts or activity.
+
+### Found a bug?
+
+Write to **bughys22@gmail.com**: what you were doing, what happened, the Windows and Zyravex versions and whether the problem repeats. A screenshot helps a lot. Do not send passwords or licence codes.
 
 ### Contact
 
@@ -110,7 +122,9 @@ Il programma è disponibile in rumeno, inglese e italiano.
 
 ### Come ottenerlo
 
-**Zyravex Security è un prodotto a pagamento.** Avete 3 giorni di prova gratuita, poi serve una licenza. Il manuale completo e l’assistenza per l’installazione sono inclusi nel prezzo. Per un’offerta, scrivete a **bughys22@gmail.com** e indicate quanti computer avete.
+**Zyravex Security è in fase di test.** Cerchiamo alcuni tester, che ricevono gratuitamente una licenza di 2 mesi. Dopo la fase di test, il programma sarà a pagamento. Per partecipare, scrivete a **bughys22@gmail.com** e indicate quale versione di Windows avete e quanti computer.
+
+Trattandosi di una versione di test, possono verificarsi errori o blocchi per sbaglio. Conservate copie di sicurezza e non installatela su computer da cui dipende il vostro lavoro.
 
 I passaggi per installare sono nella [guida breve](INSTALL.md#italiano). Per il manuale completo, scrivete in privato allo stesso indirizzo.
 
@@ -120,6 +134,10 @@ Il programma di installazione non ha ancora un certificato commerciale, quindi W
 
 - Nessun programma di sicurezza può garantire che un computer non verrà mai attaccato. Conservate copie di sicurezza.
 - Per verificare la licenza, ogni 6 ore il programma invia un identificativo del computer, il suo nome, il paese, le versioni di Windows e Zyravex e il codice di attivazione. Per la licenza non invia file, avvisi o attività.
+
+### Avete trovato un bug?
+
+Scrivete a **bughys22@gmail.com**: che cosa stavate facendo, che cosa è successo, le versioni di Windows e di Zyravex e se il problema si ripete. Uno screenshot aiuta molto. Non inviate password o codici di licenza.
 
 ### Contatti
 
