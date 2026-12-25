@@ -4,6 +4,8 @@
 
 Contact: **bughys22@gmail.com**
 
+![Zyravex Security: panoul principal / dashboard / pannello](dashboard.png)
+
 ---
 
 ## Română
